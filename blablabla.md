@@ -1,3 +1,4 @@
 - [x] #1
 - [ ] https://github.com/iamlearning5632/mateuszek-repo/issues/1
-- [ ] Add delight to the experience when all tasks are complete :tada:
+- [ ] https://github.com/iamlearning5632/public1/discussions/5#discussion-7348019
+
